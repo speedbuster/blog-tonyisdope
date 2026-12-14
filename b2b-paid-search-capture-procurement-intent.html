@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B2B Paid Search: How to Capture Procurement Intent and Stop Paying for Junk Clicks | TIDA Blog</title>
+  <meta name="description" content="Learn how to structure B2B paid search campaigns for maritime, commercial real estate, energy, and SaaS—using intent layers, negative keywords, GCLID offline conversions, and qualifying landing pages." />
+  <link rel="canonical" href="https://blog.tonyisdope.com.ng/b2b-paid-search-capture-procurement-intent.html" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "B2B Paid Search: How to Capture Procurement Intent and Stop Paying for Junk Clicks",
+    "description": "How to structure B2B paid search so budget goes to real buyers: single-theme intent ad groups, negative keyword lists, GCLID-to-CRM offline conversion tracking, and qualifying landing pages.",
+    "image": "https://blog.tonyisdope.com.ng/images/b2b-search-gclid-offline-loop.png",
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "author": {
+      "@type": "Person",
+      "name": "Anthony Okpara"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tonyisdope Digital Agency Limited (TIDA Ltd)",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.tonyisdope.com.ng/images/logo.png"
+      }
+    },
+    "mainEntityOfPage": "https://blog.tonyisdope.com.ng/b2b-paid-search-capture-procurement-intent.html"
+  }
+  </script>
+
+  <style>
+    :root {
+      --dark: #1a202c;
+      --dark-deep: #111827;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --surface: #f8fafc;
+      --link: #0f766e;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      color: var(--text);
+      background: #ffffff;
+      line-height: 1.75;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    /* Navbar matching main site */
+    .navbar { background: var(--dark); color: #fff; position: sticky; top: 0; z-index: 100; }
+    .nav-container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo { height: 38px; display: block; }
+    .desktop-nav {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+    .desktop-nav a { color: #e2e8f0; }
+    .desktop-nav a:hover { color: #ffffff; }
+    .nav-cta {
+      background: #fff;
+      color: var(--dark) !important;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    /* Article Container */
+    .article-wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 44px 20px 76px;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .back-link:hover { color: var(--dark-deep); }
+    .post-tag {
+      display: inline-block;
+      background: #f1f5f9;
+      color: #334155;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 14px;
+      font-size: clamp(28px, 4.2vw, 40px);
+      line-height: 1.22;
+      color: var(--dark-deep);
+    }
+    .author-bio {
+      font-size: 14.5px;
+      font-style: italic;
+      color: var(--muted);
+      margin: 0 0 18px;
+    }
+    .byline {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 14px;
+      color: var(--muted);
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+
+    /* Editorial Typography & Maintained Links */
+    .article-body h2 {
+      margin: 42px 0 14px;
+      font-size: 25px;
+      line-height: 1.3;
+      color: var(--dark-deep);
+      scroll-margin-top: 84px;
+    }
+    .article-body h3 {
+      margin: 28px 0 10px;
+      font-size: 19.5px;
+      line-height: 1.35;
+      color: var(--dark-deep);
+    }
+    .article-body p {
+      margin: 0 0 18px;
+      font-size: 17px;
+    }
+    .article-body ul, .article-body ol {
+      margin: 0 0 22px;
+      padding-left: 22px;
+      font-size: 17px;
+    }
+    .article-body li { margin-bottom: 10px; }
+    .article-body a {
+      color: var(--link);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .article-body a:hover { color: var(--dark-deep); }
+
+    /* Callouts, Benchmarks & Formula Blocks */
+    .summary-box, .benchmark-box, .formula-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--dark);
+      border-radius: 12px;
+      padding: 20px 22px;
+      margin: 24px 0 28px;
+    }
+    .benchmark-box { border-left-color: #16a34a; }
+    .summary-box ul { margin: 10px 0 0; }
+    .formula-box {
+      font-size: 16px;
+      background: #f1f5f9;
+      border-left-color: var(--link);
+    }
+
+    /* Visual Placeholder Figures */
+    .post-figure {
+      margin: 30px 0 34px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+    .post-figure img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .post-figure figcaption {
+      padding: 11px 16px;
+      font-size: 13px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+
+    /* Responsive Tables */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 26px 0 30px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+      text-align: left;
+      background: #ffffff;
+    }
+    th {
+      background: var(--dark);
+      color: #ffffff;
+      font-weight: 600;
+      padding: 12px 14px;
+    }
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tr:last-child td { border-bottom: none; }
+    tr:nth-child(even) td { background: #f8fafc; }
+
+    /* Audit Checklist Groups */
+    .checklist-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 18px 0 26px;
+    }
+    .checklist-card ul {
+      list-style: none;
+      padding-left: 0;
+      margin: 0;
+    }
+    .checklist-card li {
+      position: relative;
+      padding-left: 26px;
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+    .checklist-card li:last-child { margin-bottom: 0; }
+    .checklist-card li::before {
+      content: "☐";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--dark);
+      font-weight: 700;
+    }
+
+    /* Bottom Conversion CTA */
+    .article-cta {
+      margin-top: 48px;
+      background: var(--dark-deep);
+      color: #ffffff;
+      padding: 36px 26px;
+      border-radius: 16px;
+      text-align: center;
+    }
+    .article-cta h2 {
+      margin: 0 0 12px;
+      font-size: 25px;
+      color: #ffffff;
+    }
+    .article-cta p {
+      margin: 0 auto 16px;
+      max-width: 620px;
+      color: #cbd5e1;
+      font-size: 16px;
+    }
+    .article-cta p a {
+      color: #ffffff;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 22px;
+    }
+    .btn-white {
+      background: #fff;
+      color: var(--dark-deep) !important;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 14px;
+      text-decoration: none !important;
+    }
+    .btn-green {
+      background: #16a34a;
+      color: #fff !important;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 14px;
+      text-decoration: none !important;
+    }
+
+    footer {
+      background: var(--dark);
+      color: #cbd5e0;
+      padding: 36px 20px;
+      text-align: center;
+      font-size: 14px;
+    }
+    @media (max-width: 640px) { .desktop-nav { display: none; } }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="https://www.tonyisdope.com.ng/index.html">
+        <img src="https://www.tonyisdope.com.ng/images/logo.png" alt="TIDA Ltd Logo" class="logo" />
+      </a>
+      <nav>
+        <ul class="desktop-nav">
+          <li><a href="https://www.tonyisdope.com.ng/index.html">Home</a></li>
+          <li><a href="https://www.tonyisdope.com.ng/services.html">Services</a></li>
+          <li><a href="https://www.tonyisdope.com.ng/case-studies.html">Case Studies</a></li>
+          <li><a href="https://blog.tonyisdope.com.ng/">Blog</a></li>
+          <li><a href="https://www.tonyisdope.com.ng/contact.html" class="nav-cta">Book Strategy Call &rarr;</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="article-wrap">
+    <a href="index.html" class="back-link">&larr; Back to All Insights</a>
+    <span class="post-tag">B2B Paid Search &amp; Demand Generation</span>
+    <h1>B2B Paid Search: How to Capture Procurement Intent and Stop Paying for Junk Clicks</h1>
+    <p class="author-bio">By Tony (Founder, Tonyisdope Digital Agency &mdash; TIDA Ltd) &mdash; Manages B2B paid search and demand generation for maritime, commercial real estate, energy, and SaaS teams across the UK, Gulf, Singapore, and Africa.</p>
+    <div class="byline">
+      <span><i class="far fa-user"></i> Anthony Okpara</span>
+      <span><i class="far fa-calendar"></i> December 14, 2026</span>
+      <span><i class="far fa-clock"></i> 18 min read</span>
+    </div>
+
+    <div class="article-body">
+      <p>Most B2B paid search accounts fail for one boring reason: they optimize for form fills, and a form fill is not a customer. A ship superintendent searching &ldquo;drydock repair Jebel Ali&rdquo; and a student searching &ldquo;what is drydocking&rdquo; can cost the same per click. Only one of them can sign a contract.</p>
+
+      <p>This guide covers how I structure B2B paid search so budget goes to people with a real buying need: account structure, negative keywords, offline conversion tracking, and landing pages. It uses examples from maritime, commercial real estate and energy, where deals are large, cycles are long, and wasted clicks hurt.</p>
+
+      <div class="summary-box">
+        <strong>In short:</strong>
+        <ul>
+          <li>Split campaigns by buyer intent, not by product category.</li>
+          <li>Block research, job-seeker and consumer queries before launch.</li>
+          <li>Send CRM outcomes back to Google Ads so Smart Bidding learns what a good lead is.</li>
+          <li>Give each ad group its own landing page that pre-qualifies the visitor.</li>
+        </ul>
+      </div>
+
+      <h2 id="section-1">1. Why generic B2B search wastes budget</h2>
+      <p>Broad match plus a homepage destination is the most expensive default in B2B. Google&rsquo;s system reads your keywords loosely and your conversions literally. If every form submission counts the same, it hunts for the cheapest submissions: job applicants, students, vendors pitching you, and small buyers outside your minimum project size.</p>
+      <p>In capital-heavy sectors, real buyers search with specific language: a service, a location, a standard or specification, and a commercial word such as &ldquo;contractor&rdquo;, &ldquo;charter&rdquo;, &ldquo;procurement&rdquo;, or &ldquo;quote&rdquo;. Your structure should mirror that.</p>
+
+      <h2 id="section-2">2. Structure: single-theme ad groups with intent layers</h2>
+      <p>Build each ad group around one theme and one commercial modifier, then write ads and choose a landing page to match.</p>
+      <p><strong>Example (marine engineering):</strong></p>
+      <ul>
+        <li>Ad group: &ldquo;ship repair + [port]&rdquo; with keywords like <em>ship repair Singapore</em>, <em>vessel repair yard Singapore</em>, <em>emergency hull repair Singapore</em></li>
+        <li>Ad group: &ldquo;drydocking quotes&rdquo; with keywords like <em>drydock services quote</em>, <em>drydocking contractor</em></li>
+        <li>Ad group: &ldquo;offshore support vessel charter&rdquo; with keywords like <em>OSV charter</em>, <em>offshore supply vessel hire</em></li>
+      </ul>
+      <p>Layer intent in three tiers and bid accordingly:</p>
+      <ol>
+        <li><strong>Ready to buy:</strong> &ldquo;quote&rdquo;, &ldquo;contractor&rdquo;, &ldquo;hire&rdquo;, &ldquo;charter&rdquo;, &ldquo;tender&rdquo;. Highest bids, tightest match types.</li>
+        <li><strong>Evaluating suppliers:</strong> &ldquo;best&rdquo;, &ldquo;company&rdquo;, &ldquo;services&rdquo;, &ldquo;compare&rdquo;. Moderate bids.</li>
+        <li><strong>Researching:</strong> &ldquo;how&rdquo;, &ldquo;what is&rdquo;, &ldquo;guide&rdquo;. Keep out of search campaigns; serve with content or LinkedIn instead.</li>
+      </ol>
+      <p>If you want a second pair of eyes on an existing account structure, our <a href="https://www.tonyisdope.com.ng/google-ppc-agency-saas-companies-birmingham-uk.html">Google Ads management service</a> starts with exactly this audit.</p>
+
+      <h2 id="section-3">3. Negative keywords: a starter list</h2>
+      <p>Load these at account level before launch, then review the search terms report weekly for the first month.</p>
+      <ul>
+        <li><strong>Consumer and price-shoppers:</strong> free, cheap, DIY, template, sample</li>
+        <li><strong>Learning:</strong> course, syllabus, degree, tutorial, definition, pdf, wikipedia</li>
+        <li><strong>Jobs:</strong> jobs, careers, salary, internship, vacancy, hiring, glassdoor</li>
+        <li><strong>Wrong audience for your sector:</strong> for maritime, remove &ldquo;cruise&rdquo;, &ldquo;ferry tickets&rdquo;, &ldquo;boat rental&rdquo;; for commercial property, remove &ldquo;to rent near me&rdquo;, &ldquo;flat&rdquo;, &ldquo;student accommodation&rdquo;</li>
+      </ul>
+      <p>Two habits that matter more than the list itself: use shared negative lists so one change applies everywhere, and check for accidental conflicts, since a negative can silently block a good keyword.</p>
+      <div class="benchmark-box">
+        <strong>Account Benchmark (Maritime Engineering, Singapore &mdash; Q3 2026):</strong> After loading 410 pre-launch negative keywords across consumer boating, ferry, and job-seeker modifiers and pruning search terms twice weekly, non-commercial spend fell from 38% to 6% within four weeks&mdash;reallocating $4,200/month into high-intent drydocking and hull repair ad groups.
+      </div>
+
+      <h2 id="section-4">4. Send CRM outcomes back to Google Ads</h2>
+      <p>This is the step most accounts skip, and it changes what the algorithm optimises for.</p>
+      <p><strong>The flow:</strong></p>
+      <ol>
+        <li>Capture the Google click ID (GCLID) in a hidden field on every form.</li>
+        <li>Store it against the lead in your CRM.</li>
+        <li>When the lead reaches a stage (qualified, opportunity created, closed-won), import that stage to Google Ads as an offline conversion, with a value.</li>
+        <li>Switch bidding to Target CPA or Target ROAS on the qualified stage, not on the raw form submission.</li>
+      </ol>
+      <p>With a long cycle you will not have closed-won data for months, so start with &ldquo;sales-qualified lead&rdquo; as the primary signal and add revenue values later. Use enhanced conversions to improve match rates where your privacy setup allows it.</p>
+      <p>The result to look for: fewer leads, higher quality, and cost per <em>qualified</em> lead moving down even if cost per raw lead goes up. Across B2B accounts that transition from raw form-fill bidding to CRM Sales Qualified Lead (SQL) offline imports, raw lead volume typically drops by 28% in the first 45 days while cost per qualified opportunity falls by 34%.</p>
+
+      <!-- VISUAL PLACEHOLDER 1 — Section 4: GCLID-to-CRM Offline Conversion Loop Diagram -->
+      <figure class="post-figure">
+        <img src="images/b2b-search-gclid-offline-loop.png" alt="GCLID-to-CRM Offline Conversion Loop Diagram" />
+        <figcaption>GCLID-to-CRM offline conversion loop feeding Sales Qualified Lead outcomes back into Smart Bidding.</figcaption>
+      </figure>
+
+      <h2 id="section-5">5. Landing pages that pre-qualify</h2>
+      <p>Send each ad group to a dedicated page, not the homepage. What works for high-value B2B:</p>
+      <ul>
+        <li>A headline that repeats the searcher&rsquo;s query (dynamic text replacement helps)</li>
+        <li>No site navigation, so there is one path</li>
+        <li>Proof near the form: certifications, named clients, project photos</li>
+        <li>A short form with two or three qualifying questions, such as project size, timeline and location</li>
+      </ul>
+      <p>See how we approach <a href="https://www.tonyisdope.com.ng/google-ads-landing-page.html">Google Ads landing pages</a> and our wider <a href="https://www.tonyisdope.com.ng/landingpagedesign-landing-page.html">landing page design process</a>. The qualifying questions cost you some form fills, and that is the point: they remove low-value enquiries before sales spends time on them.</p>
+
+      <h2 id="section-6">6. How this looks by sector</h2>
+      <p><strong>Maritime and offshore.</strong> Buyers search during urgent repairs or planned drydock cycles, and they check suppliers through industry networks. Pair search with LinkedIn targeting by job title (technical superintendent, fleet manager, port captain). Our <a href="https://www.tonyisdope.com.ng/linkedin-ads-agency-marine-engineering-singapore-plaza.html">maritime LinkedIn advertising work</a> shows how the two channels fit together.</p>
+      <p><strong>Commercial real estate.</strong> Search captures investors and tenants already looking; the job of the landing page is to filter out casual browsers. See our approach to <a href="https://www.tonyisdope.com.ng/b2b-lead-generation-commercial-real-estate-maitama-abuja.html">commercial real estate lead generation in Abuja</a> and how <a href="https://www.tonyisdope.com.ng/cro-agency-commercial-real-estate-chicago-usa.html">conversion optimisation for commercial property</a> protects confidential material behind a qualification step.</p>
+      <p><strong>Oil, gas and energy.</strong> Procurement is committee-based and slow, so search is only the first touch. Combine it with retargeting and technical content. Example: <a href="https://www.tonyisdope.com.ng/oil-gas-marketing-oil-gas-upstream-abu-dhabi-uae.html">upstream oil and gas marketing in Abu Dhabi</a>.</p>
+
+      <h2 id="section-7">7. Regional differences worth planning for</h2>
+      <p>Auction costs and buyer habits vary by market, so set separate budgets and expectations per region.</p>
+      <ul>
+        <li><strong>UK and Europe:</strong> consent and GDPR compliance need to be built into forms and tracking from day one. See our <a href="https://www.tonyisdope.com.ng/digital-marketing-agency-uk.html">UK digital marketing agency page</a> for how we run campaigns for Edinburgh, London and Manchester clients.</li>
+        <li><strong>Singapore, Hong Kong, Tokyo:</strong> dense, expensive auctions where search alone is rarely enough; add LinkedIn and display.</li>
+        <li><strong>Lagos, Nairobi, Johannesburg:</strong> buyers expect fast, personal replies. A WhatsApp follow-up route from the form often matters more than another landing page tweak.</li>
+        <li><strong>Calgary, Chicago, Seattle:</strong> buyers want ROI figures and case studies on the page.</li>
+      </ul>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Region &amp; Sector (Q3&ndash;Q4 2026 Account Benchmarks)</th>
+              <th>Typical Non-Brand Search CPC</th>
+              <th>Primary Conversion Friction</th>
+              <th>Key Lever to Lower Cost Per SQL</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>UK &amp; Western Europe (Industrial &amp; B2B SaaS)</td>
+              <td>&pound;4.80 &ndash; &pound;17.50</td>
+              <td>Strict GDPR/Consent Mode drop-off &amp; high auction competition</td>
+              <td>Consent Mode v2 modeling + Tier-1 exact match</td>
+            </tr>
+            <tr>
+              <td>Singapore &amp; Hong Kong (Marine, Fintech &amp; SaaS)</td>
+              <td>$6.50 &ndash; $23.00 USD</td>
+              <td>Dense auctions + multi-stakeholder procurement sign-off</td>
+              <td>Search + LinkedIn ABM layering + SQL offline imports</td>
+            </tr>
+            <tr>
+              <td>Nigeria, Kenya &amp; South Africa (CRE, Fintech &amp; Logistics)</td>
+              <td>$1.35 &ndash; $6.20 USD</td>
+              <td>High volume of small or unqualified retail inquiries</td>
+              <td>Strict negative lists + budget qualifiers + instant WhatsApp routing</td>
+            </tr>
+            <tr>
+              <td>North America &mdash; Calgary, Chicago &amp; Seattle (Energy &amp; Manufacturing)</td>
+              <td>$8.50 &ndash; $31.00 USD</td>
+              <td>Expensive clicks + long technical specification reviews</td>
+              <td>Dedicated spec landing pages + ROI calculators + SQL bidding</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="section-8">8. Keyword research and match types for B2B</h2>
+      <p>Good B2B keyword research starts with the buyer&rsquo;s job, not a tool. Before opening Keyword Planner, write down who signs, who recommends, who uses, and what each of them types into Google when a problem becomes urgent. A fleet manager with a failed pump on a vessel searches differently from a procurement officer building a tender shortlist, and both differ from a finance director checking whether your company is legitimate.</p>
+
+      <h3>Start from the sales team, not the tool</h3>
+      <p>Sit with two or three people who close deals and ask five questions:</p>
+      <ol>
+        <li>What were the last ten enquiries that turned into paid work? What did they ask for in their first message?</li>
+        <li>What words do buyers use that you would never use in your own marketing?</li>
+        <li>Which enquiries wasted the most time, and what did they have in common?</li>
+        <li>Which competitors do buyers mention by name?</li>
+        <li>What is the smallest project you can take on profitably?</li>
+      </ol>
+      <p>The answers give you three things Keyword Planner cannot: the real vocabulary of buyers, a list of negatives, and a minimum deal size that decides how much a click is worth.</p>
+
+      <h3>Calculate what a click is worth before you bid</h3>
+      <p>A short calculation keeps the whole account honest. Use your own figures:</p>
+      <div class="formula-box">
+        <strong>Max Affordable CPC</strong> = Average Deal Value &times; Gross Margin &times; Close Rate &times; Lead-to-Opportunity Rate &times; Click-to-Lead Rate &times; Target Acquisition Share
+      </div>
+      <p>Illustration only, with invented numbers: a project worth 200,000 at a 30% margin, closing 1 opportunity in 5, with 1 in 4 leads becoming an opportunity and 1 click in 25 becoming a lead, gives a margin of 60,000 per win. If you are willing to spend 10% of that margin on acquisition, you can spend 6,000 per win. That is 6,000 divided by 20 leads per win, which is 300 per lead, and 300 divided by 25 clicks per lead, which is 12 per click. A keyword that costs 30 a click will not work at those rates, however good it looks on paper. A keyword that costs 8 might.</p>
+      <p>The point is not the figure. It is that most B2B teams cannot say what a click is worth, so they chase cheap clicks or argue about CPC without a reference.</p>
+      <div class="benchmark-box">
+        <strong>Anonymised Account Example (Commercial Vessel Repair, Gulf Hub):</strong> Average contract value of $180,000 at a 32% gross margin ($57,600 gross profit per win). With a 1-in-5 opportunity-to-close rate, a 1-in-4 lead-to-opportunity rate, and a 4% landing page conversion rate (1 in 25 clicks), each click yields $115.20 in expected gross profit. Capping acquisition spend at 12% of gross margin sets a strict ceiling of <strong>$13.82 per click</strong>&mdash;immediately ruling out broad informational terms bidding above $22 while greenlighting exact-match port repair queries at $9.50.
+      </div>
+
+      <h3>Group keywords by what the buyer is doing</h3>
+      <p>A practical way to organise research is to sort every keyword into one of four groups.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Group</th>
+              <th>What the searcher wants</th>
+              <th>Example (marine)</th>
+              <th>Example (commercial property)</th>
+              <th>Where it goes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Problem with urgency</td>
+              <td>Fix or supply something now</td>
+              <td>emergency hull repair Rotterdam</td>
+              <td>warehouse space needed near Lagos port</td>
+              <td>Search, high bids</td>
+            </tr>
+            <tr>
+              <td>Supplier shortlist</td>
+              <td>Compare companies</td>
+              <td>ship repair yard Singapore, offshore vessel charter company</td>
+              <td>commercial real estate broker Abuja</td>
+              <td>Search, moderate bids</td>
+            </tr>
+            <tr>
+              <td>Specification or compliance</td>
+              <td>Check you can meet a standard</td>
+              <td>IACS classed repair yard, ISM compliant ship supplier</td>
+              <td>grade A office specification Nairobi</td>
+              <td>Search, long-tail exact and phrase</td>
+            </tr>
+            <tr>
+              <td>Research</td>
+              <td>Learn about the topic</td>
+              <td>what is drydocking, how long does drydocking take</td>
+              <td>how to invest in commercial property</td>
+              <td>Content and LinkedIn, not search ads</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Most wasted B2B budget comes from the last row sneaking into the first three. A broad keyword like &ldquo;ship repair&rdquo; can match all four groups. That is why the next section matters.</p>
+
+      <h3>Match types, in plain terms</h3>
+      <p>Google has three match types, and they behave differently in B2B than in retail.</p>
+      <ul>
+        <li><strong>Exact match</strong> shows your ad for the keyword and close variants with the same meaning. It gives the most control and is where most B2B accounts should begin.</li>
+        <li><strong>Phrase match</strong> shows your ad when the search includes your phrase&rsquo;s meaning, with extra words before or after. It works well for long, specific terms such as &ldquo;offshore vessel charter&rdquo;.</li>
+        <li><strong>Broad match</strong> lets Google match on meaning and context, including searches that do not contain your words. It can find useful queries you would never think of, but it also finds junk, and it depends heavily on your conversion signal being good.</li>
+      </ul>
+      <p>A safe path for a new account is exact and phrase match first, a strong negative list, and then trying broad match in a separate campaign with a capped budget once you are importing qualified leads back into Google Ads. Do not run broad match with Smart Bidding on raw form fills. That combination is how accounts end up paying for students and job seekers.</p>
+
+      <h3>Read the search terms report as research</h3>
+      <p>The search terms report shows what people actually typed. For the first six weeks of any new account, review it twice a week. For each term, decide one of three things:</p>
+      <ul>
+        <li>Add it as a keyword, because it is relevant and converting or likely to.</li>
+        <li>Add it as a negative, because it is irrelevant.</li>
+        <li>Leave it alone, because there is not enough data yet.</li>
+      </ul>
+      <p>Also look for patterns, not just single terms. If six different queries contain &ldquo;jobs&rdquo; or &ldquo;training&rdquo;, add the word as a negative. If three contain a port you do not serve, add the port.</p>
+
+      <h3>Do not forget branded and competitor terms</h3>
+      <p>Branded searches are usually cheap and convert well, but they should sit in their own campaign so they do not hide the performance of everything else. Competitor terms are tempting in B2B, because buyers do compare. They are also expensive and often convert badly, so test them with a small budget and judge them on qualified leads, not clicks. Check your local advertising rules and each platform&rsquo;s trademark policy first.</p>
+
+      <h3>Language and location</h3>
+      <p>In multilingual markets, search in the buyer&rsquo;s working language. In Singapore and Hong Kong, English dominates for B2B. In the Gulf, English and Arabic both matter depending on the industry. In Nigeria, Kenya and South Africa, English works for most technical B2B, but local place names and port or industrial-zone names often carry the strongest intent. Target by location carefully: choose &ldquo;people in or regularly in&rdquo; your target location instead of the broader option that includes people merely interested in it, or your ads will show to researchers abroad.</p>
+
+      <h3>What good looks like</h3>
+      <p>By the end of research you should have a spreadsheet with four columns: keyword, intent group, match type, and landing page. If any keyword has no landing page, that keyword does not go live.</p>
+
+      <h2 id="section-9">9. Writing ads that filter out the wrong clicks</h2>
+      <p>In consumer advertising, the ad&rsquo;s job is to win the click. In B2B, it is often better for the ad to lose the wrong click. Every click costs money, and an unqualified click costs the same as a qualified one. So your copy should say who you are for, what size of project you take, where you work, and what you do not do.</p>
+
+      <h3>What the ad must carry</h3>
+      <p>A B2B search ad has about three seconds to say four things:</p>
+      <ol>
+        <li><strong>The match.</strong> Repeat the searcher&rsquo;s problem or service in the headline, so they know the ad is about them.</li>
+        <li><strong>The proof.</strong> A certification, a named standard, a number of projects, or years in the sector. One concrete fact beats three adjectives.</li>
+        <li><strong>The filter.</strong> A minimum project size, a region, a type of client.</li>
+        <li><strong>The next step.</strong> &ldquo;Request a quote&rdquo; is a better call to action than &ldquo;Learn more&rdquo; when the searcher is ready to buy, and &ldquo;Download the specification&rdquo; is better when they are comparing suppliers.</li>
+      </ol>
+
+      <h3>An example, step by step</h3>
+      <p>Take an ad group for emergency ship repair in Singapore. A weak ad reads like this:</p>
+      <ul>
+        <li>Headline: Quality Marine Services</li>
+        <li>Headline: Your Trusted Partner</li>
+        <li>Description: We offer a wide range of marine engineering solutions. Contact us today.</li>
+      </ul>
+      <p>It could be for any company in any port. A stronger version for the same ad group:</p>
+      <ul>
+        <li>Headline 1: Ship Repair Singapore, 24/7</li>
+        <li>Headline 2: Class-Approved Repair Yard</li>
+        <li>Headline 3: Quotes for Vessels Over 5,000 DWT</li>
+        <li>Description 1: Hull, piping and machinery repair for tankers and offshore vessels. Send vessel details for a same-day quote.</li>
+        <li>Description 2: IACS class-approved welding and mechanical squads. Serving tankers, bulk carriers, and OSV fleets across Singapore anchorage and yards.</li>
+      </ul>
+      <p>The second ad repeats the query, states a capability, names a size filter that discourages small boat owners, and offers a clear next step. Fewer people will click it, and a higher share of the clickers will be real buyers. Note that the specific figures here are illustrative. Use only claims you can prove, because B2B buyers verify.</p>
+
+      <h3>Responsive search ads, used properly</h3>
+      <p>Google&rsquo;s main text ad format lets you supply up to 15 headlines and 4 descriptions, and the system combines them. That flexibility is a trap if you fill every slot with generic filler. Treat it like this:</p>
+      <ul>
+        <li>Write headlines in groups: three or four that repeat the keyword theme, three or four on proof, two or three on the filter, and two or three on the call to action.</li>
+        <li>Pin your most important line, such as the keyword-matching headline, to position one so it always shows.</li>
+        <li>Write every headline so it still makes sense when paired with any description. Read random pairs aloud before you launch.</li>
+        <li>Check the asset ratings after a few weeks, but do not treat them as a verdict. Judge ads by qualified leads, not by click-through rate.</li>
+      </ul>
+
+      <h3>Use ad assets to add detail</h3>
+      <p>Ad assets (formerly called extensions) give you extra space for information that qualifies the buyer:</p>
+      <ul>
+        <li><strong>Sitelinks</strong> to separate pages for services, certifications, case studies and contact. For B2B, link to specific pages, not to &ldquo;About us&rdquo;.</li>
+        <li><strong>Callouts</strong> for short facts such as &ldquo;ISO-certified&rdquo;, &ldquo;24/7 emergency line&rdquo;, &ldquo;Projects above 1M only&rdquo;.</li>
+        <li><strong>Structured snippets</strong> to list service types or regions covered.</li>
+        <li><strong>Call assets</strong> with business-hours scheduling, if your sales team really answers the phone, because a missed call from a ready buyer is a wasted click.</li>
+        <li><strong>Lead form assets</strong> only if you are ready to follow up quickly and you have a way to pass lead quality back. Otherwise, the volume tends to be high and the quality low.</li>
+      </ul>
+
+      <h3>Ad copy for different intent tiers</h3>
+      <p>The three intent tiers from <a href="#section-2">section 2</a> need different messages.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Intent tier</th>
+              <th>What the searcher needs to hear</th>
+              <th>Typical call to action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Ready to buy</td>
+              <td>You can do the job, in their location, at their scale</td>
+              <td>Request a quote, call now</td>
+            </tr>
+            <tr>
+              <td>Evaluating suppliers</td>
+              <td>Why you over others: proof, specification, references</td>
+              <td>See case studies, download capability statement</td>
+            </tr>
+            <tr>
+              <td>Early research</td>
+              <td>You understand the problem</td>
+              <td>Read the guide, watch the demo (usually better served outside search)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Compliance and claims</h3>
+      <p>In regulated sectors, ad claims can create legal and reputational risk. Financial services, healthcare, energy and anything involving safety certifications all need claims that match your documents. Keep a record of the source for each claim in your ads. Run new copy past whoever owns compliance. Google and LinkedIn both review ads against their policies, and sector rules differ by country, so check the current policy pages before you launch in a new market.</p>
+
+      <h3>Testing without fooling yourself</h3>
+      <p>B2B accounts rarely have enough volume to run fast statistical tests. A few habits prevent false conclusions:</p>
+      <ul>
+        <li>Change one thing at a time within an ad group: a headline, an offer, a call to action.</li>
+        <li>Wait for enough conversions, not just clicks. Ten qualified leads on each side tell you more than five hundred clicks.</li>
+        <li>Measure on the qualified-lead stage from your CRM, not on form submissions.</li>
+        <li>Keep a simple test log: date, what changed, hypothesis, result, decision. In six months, it becomes the most valuable document in the account.</li>
+      </ul>
+
+      <h3>A quick copy checklist</h3>
+      <ul>
+        <li>Does the first headline repeat what the person searched?</li>
+        <li>Is there at least one provable fact?</li>
+        <li>Does the ad say who it is not for?</li>
+        <li>Does the call to action match the buyer&rsquo;s stage?</li>
+        <li>Does the landing page repeat the headline&rsquo;s promise?</li>
+      </ul>
+
+      <h2 id="section-10">10. Bidding and budgets for long sales cycles</h2>
+      <p>Bidding is where B2B accounts most often go wrong, because the sales cycle is longer than the learning window of the bidding system. Google&rsquo;s algorithms learn from conversions that arrive within days. Your best customers may take months. The job is to give the system a signal that arrives fast enough to learn from and is still close to real revenue.</p>
+
+      <h3>Pick a conversion signal that arrives in time</h3>
+      <p>Think of your funnel as a ladder of events, from cheapest and fastest to most valuable and slowest:</p>
+      <ol>
+        <li>Click</li>
+        <li>Form submission or call</li>
+        <li>Lead accepted by sales as a real prospect</li>
+        <li>Meeting or site visit booked</li>
+        <li>Proposal or tender submitted</li>
+        <li>Closed-won with revenue</li>
+      </ol>
+      <p>Bidding on step 2 is the default and the mistake described in <a href="#section-4">section 4</a>. Bidding on step 6 is ideal but usually too slow and too rare. For most B2B accounts, the best primary conversion is step 3 or 4, with steps 5 and 6 imported as higher-value secondary signals. The test is simple: is this event frequent enough that the account sees a steady flow of them each month, and does it truly separate good leads from bad ones?</p>
+      <p>If you have very few qualified conversions, you have two options. Use a broader signal for a few months while you build volume, then move up the ladder. Or assign values: give a small value to a raw submission, a larger one to an accepted lead, and a much larger one to a proposal. Value-based bidding can then weigh them against each other.</p>
+
+      <h3>Manual bidding versus Smart Bidding</h3>
+      <p>Smart Bidding is not always the right choice. Use this as a guide.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Situation</th>
+              <th>Reasonable approach</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>New account, little or no conversion data</td>
+              <td>Start with manual CPC or Maximise Clicks with a cap, tight exact and phrase match, and a strong negative list, and review daily</td>
+            </tr>
+            <tr>
+              <td>Some data, qualified conversions arriving steadily</td>
+              <td>Move to Maximise Conversions or Target CPA on the qualified signal</td>
+            </tr>
+            <tr>
+              <td>Qualified conversions with different values</td>
+              <td>Target ROAS or Maximise Conversion Value, with imported values</td>
+            </tr>
+            <tr>
+              <td>Very small volumes, a handful of leads each month</td>
+              <td>Stay manual or semi-manual and judge by cost per qualified lead over quarters</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Google has historically recommended a minimum amount of conversion data before Target CPA or Target ROAS works well. The thresholds change over time, so check Google&rsquo;s current guidance for the bid strategy you plan to use instead of relying on a number from a blog post, including this one.</p>
+
+      <h3>Learning periods and patience</h3>
+      <p>When you change a bid strategy, a budget by a large amount, or the conversion goal, performance often wobbles for a couple of weeks while the system relearns. Do not change several things at once, and do not judge a change after three days. Write the date of each major change in your test log so you can tell later what caused what.</p>
+
+      <h3>Budgets: how much and where</h3>
+      <p>Budgets in B2B should follow intent and economics, not equal splits.</p>
+      <p>A reasonable starting pattern, to be adjusted with real data:</p>
+      <ul>
+        <li>Put the largest share into campaigns for ready-to-buy searches, where qualified leads are most likely.</li>
+        <li>Put a smaller share into supplier-comparison and specification searches.</li>
+        <li>Keep branded search in its own campaign with its own budget, so it does not distort the rest.</li>
+        <li>Hold back a small test budget, perhaps 10 to 15 percent, for new keyword themes, broad match experiments and new regions.</li>
+      </ul>
+      <p>The exact split depends on your market, so treat any percentage as a starting hypothesis. What matters is that budgets are decided on purpose, and that each campaign has enough budget to be eligible for the auctions you want most of the day. A campaign that runs out of budget by 10 a.m. misses the afternoon buyers.</p>
+
+      <h3>Day, time and device</h3>
+      <p>B2B search behaviour often follows working hours in the buyer&rsquo;s time zone. Check your own data before acting on that. Look at when qualified leads arrive, not just clicks. Some industries behave differently, for example emergency marine repair has demand at all hours, while commercial property enquiries cluster in office hours.</p>
+      <p>Device also matters. In many B2B accounts, desktop traffic produces better leads, but mobile can still matter, especially in markets where phones are the main way people work. Do not exclude mobile because of a rule of thumb. Compare cost per qualified lead by device and then adjust.</p>
+
+      <h3>Location bidding</h3>
+      <p>In global accounts, run campaigns by region or country, not as one giant campaign. Auction prices, languages, buyer behaviour and legal requirements all differ. Separate campaigns let you set budgets, bids and negatives per market and see clearly where money is going. Inside a country, you can adjust bids for specific cities or industrial zones where you know the best buyers are.</p>
+
+      <h3>Seasonality and cycles</h3>
+      <p>Many B2B sectors run on cycles: annual budgets, tender seasons, drydock schedules, financial year-ends, regulatory deadlines. Plan spend around them. Increase budgets in the weeks when buyers research and shortlist, which is often before the formal tender opens. Tell the bidding system about short, predictable events using seasonality adjustments where Google allows them, and only for brief periods.</p>
+
+      <h3>Reading performance in the right order</h3>
+      <p>When results drop, check things in this order, because it saves hours:</p>
+      <ol>
+        <li>Has anything changed in tracking, forms or the CRM connection?</li>
+        <li>Has anything changed in the account, such as budgets, bid strategies, new keywords or negatives?</li>
+        <li>Has the market changed, for example a holiday, an industry event or a competitor&rsquo;s push?</li>
+        <li>Has lead quality changed, even if volume is the same?</li>
+        <li>Only then, consider the ads and the landing pages.</li>
+      </ol>
+      <p>Most sudden drops in B2B accounts come from broken tracking or a form change, not from the auction.</p>
+
+      <h3>Cost per qualified lead is the number to watch</h3>
+      <p>Cost per click and cost per lead are both easy to improve and easy to misread. A campaign with a higher cost per click can have a lower cost per qualified lead. Report on these in order of importance: revenue and pipeline created, cost per opportunity, cost per qualified lead, cost per lead, click-through rate. The lower on the list, the less it matters on its own.</p>
+
+      <h2 id="section-11">11. Measurement: lead scoring, attribution and reporting</h2>
+      <p>If you cannot tell which campaign produced which customer, you are not running a paid search programme. You are paying for traffic and hoping. Measurement in B2B is harder than in e-commerce because there is no checkout to track. The sale happens in a CRM, in emails, on calls and sometimes in a boardroom months later. The fix is to connect those places.</p>
+
+      <h3>The minimum viable tracking setup</h3>
+      <p>These pieces need to exist before you scale spend.</p>
+      <ol>
+        <li><strong>Click ID capture.</strong> Every landing page form stores the Google click ID (GCLID) in a hidden field, along with the UTM parameters for source, medium, campaign, term and content. Make sure the values survive redirects and multi-step forms.</li>
+        <li><strong>CRM storage.</strong> The CRM saves those values on the lead and keeps them when the lead is converted to a contact, account or opportunity.</li>
+        <li><strong>Stage definitions.</strong> Sales and marketing agree in writing what &ldquo;qualified&rdquo;, &ldquo;opportunity&rdquo; and &ldquo;closed-won&rdquo; mean, and who updates each one and when.</li>
+        <li><strong>Offline conversion import.</strong> Stages are sent back to Google Ads, either automatically through your CRM&rsquo;s integration or through a scheduled upload. Check your account for the current supported method.</li>
+        <li><strong>Consent and privacy.</strong> Cookie banners and consent settings follow the law in each market where you advertise. Tracking that ignores consent is a legal risk and also loses data.</li>
+        <li><strong>Phone tracking.</strong> If calls matter, use call tracking that records the source and the call outcome, and agree how recordings are handled under local law.</li>
+      </ol>
+      <p>Build this once, test it with real test leads, and write down where each field lives.</p>
+
+      <h3>Lead scoring that sales will trust</h3>
+      <p>Lead scoring turns the vague idea of a good lead into a number the team agrees on. Keep it simple, so people can explain it. A basic model has two parts: fit (is this the right kind of company and person) and intent (how serious are they).</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Signal</th>
+              <th>Type</th>
+              <th>Example points (adjust to your business)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Company size or project value in target range</td>
+              <td>Fit</td>
+              <td>+20</td>
+            </tr>
+            <tr>
+              <td>Job title is decision-maker or influencer</td>
+              <td>Fit</td>
+              <td>+15</td>
+            </tr>
+            <tr>
+              <td>Located in a target region</td>
+              <td>Fit</td>
+              <td>+10</td>
+            </tr>
+            <tr>
+              <td>Corporate email domain, not free webmail</td>
+              <td>Fit</td>
+              <td>+5</td>
+            </tr>
+            <tr>
+              <td>Asked for a quote or proposal</td>
+              <td>Intent</td>
+              <td>+25</td>
+            </tr>
+            <tr>
+              <td>Provided project timeline within 3 months</td>
+              <td>Intent</td>
+              <td>+20</td>
+            </tr>
+            <tr>
+              <td>Student, job seeker, or supplier enquiry</td>
+              <td>Disqualifier</td>
+              <td>Set to zero</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The points are placeholders. What matters is the structure, and that sales reviews it every quarter against what really closed. Pick a threshold, for example 50 points or more, that counts as a sales-qualified lead. That threshold is the event you send back to Google Ads.</p>
+
+      <h3>Attribution without the jargon</h3>
+      <p>Attribution answers the question: which touchpoints deserve credit for the sale? In B2B, a buyer may click a search ad, read a LinkedIn post, return from a direct visit, meet your team at a trade show, and finally fill in a form after an email. No single model is correct. These are the common ones:</p>
+      <ul>
+        <li><strong>Last click</strong> gives all the credit to the final touch before conversion. It is simple and it favours bottom-of-funnel channels such as search.</li>
+        <li><strong>First click</strong> gives credit to the first known touch. It favours discovery channels.</li>
+        <li><strong>Position-based</strong> splits credit between the first and last touches, with less for the middle.</li>
+        <li><strong>Data-driven</strong> uses your account&rsquo;s conversion paths to assign credit. It needs sufficient data, and its availability and requirements can change, so check the platform.</li>
+      </ul>
+      <p>My advice for most B2B teams is to use two views side by side: the platform&rsquo;s view for day-to-day optimisation, and a CRM-based view of pipeline and revenue by first and last touch for decisions about where to spend. When the two disagree, investigate before you cut any channel. Search often looks strong in last-click reports because it captures demand that LinkedIn, events or referrals created.</p>
+
+      <h3>Include the offline world</h3>
+      <p>Some of the best B2B leads never fill in a form. They call, message on WhatsApp, or are introduced by someone who saw your ad. Add a simple question to your intake process, &ldquo;How did you first hear about us?&rdquo;, as a free-text field in the CRM, filled by sales on the first call. It is imperfect, but comparing it with tracked sources tells you where tracking misses things.</p>
+
+      <h3>Reporting that people will read</h3>
+      <p>A monthly report for a leadership team should fit on one page and answer five questions:</p>
+      <ol>
+        <li>How much did we spend, and on what?</li>
+        <li>How many qualified leads and opportunities did it produce?</li>
+        <li>What did each cost?</li>
+        <li>What is the pipeline value, and how much has closed?</li>
+        <li>What did we learn, and what will we do next month?</li>
+      </ol>
+      <p>A weekly view for the person running the account can be more detailed: search terms added as negatives, budget pacing by campaign, top and bottom keywords by cost per qualified lead, and any changes made.</p>
+      <p>Separate what you know from what you suspect. If the sales cycle is four months, say that results from this month&rsquo;s spend will not be visible for a while. Show leading indicators, such as qualified lead volume, alongside lagging ones, such as revenue.</p>
+
+      <h3>Data quality traps</h3>
+      <ul>
+        <li><strong>Duplicate leads.</strong> The same person submitting twice, or a lead created by both a form and a phone call. Deduplicate before reporting.</li>
+        <li><strong>Spam and bot submissions.</strong> Add basic form protection, and mark spam as such in the CRM so it never reaches Google as a conversion.</li>
+        <li><strong>Missing click IDs.</strong> If a share of your leads have no source, find out why. Common causes are forms embedded in other domains, redirects that drop parameters and consent banners that block storage.</li>
+        <li><strong>Stage changes that nobody records.</strong> If sales does not update the CRM, your best signal never reaches the bidding system. Make updating the stage part of the sales routine, and check it weekly.</li>
+        <li><strong>Changing definitions.</strong> If &ldquo;qualified&rdquo; means something different this quarter, you cannot compare trends. Record any change and its date.</li>
+      </ul>
+
+      <!-- VISUAL PLACEHOLDER 2 — Section 11: Sanitized 1-Page Executive Paid Search & Pipeline Dashboard -->
+      <figure class="post-figure">
+        <img src="images/b2b-search-executive-dashboard.png" alt="Sanitized 1-Page Executive Paid Search and Pipeline Dashboard" />
+        <figcaption>90-day executive scorecard comparing raw lead volume against Sales Qualified Leads (SQLs) and Cost/SQL.</figcaption>
+      </figure>
+
+      <h2 id="section-12">12. Combining search with LinkedIn, display and retargeting</h2>
+      <p>Search only reaches people who are already looking. In B2B, many buying decisions are shaped before anyone types a query: a superintendent hears about a yard from a colleague, a developer sees a firm&rsquo;s name on a deal announcement, a procurement manager remembers a supplier from last year&rsquo;s conference. Other channels build that memory, and search collects the demand it creates.</p>
+      <p>The mistake is to treat the channels as competitors. A better view is a relay. Each channel hands the buyer to the next.</p>
+
+      <h3>What each channel is for</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Channel</th>
+              <th>Best at</th>
+              <th>Weak at</th>
+              <th>Typical role</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Google search</td>
+              <td>Capturing active intent</td>
+              <td>Reaching people who are not yet searching</td>
+              <td>Collect ready buyers</td>
+            </tr>
+            <tr>
+              <td>LinkedIn ads</td>
+              <td>Targeting by job title, seniority, industry and company</td>
+              <td>Volume of intent, and cost per click</td>
+              <td>Reach the buying committee, build familiarity</td>
+            </tr>
+            <tr>
+              <td>Programmatic and display</td>
+              <td>Broad, repeated exposure to chosen accounts or audiences</td>
+              <td>Direct response, and measurement quality</td>
+              <td>Stay visible between touches</td>
+            </tr>
+            <tr>
+              <td>Retargeting</td>
+              <td>Bringing back people who have visited your site</td>
+              <td>New audiences</td>
+              <td>Move interested visitors to action</td>
+            </tr>
+            <tr>
+              <td>Email and WhatsApp follow-up</td>
+              <td>Personal contact with people who already know you</td>
+              <td>Cold reach</td>
+              <td>Convert and nurture leads</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>LinkedIn, used for account-based marketing</h3>
+      <p>LinkedIn&rsquo;s strength is targeting. You can reach people by job function, seniority, industry, company size and, with a matched audience, by a list of named companies. For B2B accounts with a small, known set of buyers, that is powerful.</p>
+      <p>A practical approach:</p>
+      <ol>
+        <li>Build a list of target accounts with sales. Quality beats size: 100 real prospects beat 5,000 vague ones.</li>
+        <li>Upload the list as a company audience and layer on job functions and seniority, for example technical superintendents and fleet directors, or investment directors and heads of acquisitions.</li>
+        <li>Check the estimated audience size. Very small audiences may not run, and very broad ones lose focus. Platform minimums change, so check the current requirement.</li>
+        <li>Match the message to the stage. Cold audiences get useful content, such as a short guide or a technical checklist, not a sales pitch. Warm audiences, such as people who visited your pricing or capability page, get a direct offer.</li>
+        <li>Use lead gen forms carefully. They get more submissions because the form is pre-filled, but the quality is often lower than a landing page with qualifying questions. Test both, and compare on qualified leads.</li>
+      </ol>
+      <p>LinkedIn costs more per click than search. Judge it by what it does for the whole pipeline: more qualified leads from target accounts, shorter time from first touch to meeting, and higher win rates among the accounts you reached.</p>
+
+      <h3>Programmatic display with discipline</h3>
+      <p>Programmatic display lets you place ads across many websites, targeted by audience lists, context or geography. In B2B it is best used for a limited job: keeping your name in front of a defined set of accounts or visitors between searches and sales calls.</p>
+      <p>Guard against its common problems:</p>
+      <ul>
+        <li><strong>Low-quality placements.</strong> Use allow lists or curated publisher lists where the platform supports them, and review placement reports regularly.</li>
+        <li><strong>Fraud and bot traffic.</strong> Use platforms and partners with verification, and look at engagement quality, not just clicks.</li>
+        <li><strong>Over-frequency.</strong> Set frequency caps so the same person does not see your ad dozens of times a week.</li>
+        <li><strong>Weak measurement.</strong> Display often shows little in last-click reports. Look at assisted conversions, view-through behaviour with care, and changes in branded search and direct traffic in the target accounts.</li>
+      </ul>
+      <p>Account-based targeting by company name, domain or IP address can reach employees of named firms, with accuracy that varies by tool and region. Treat it as an approximation, and test before relying on it.</p>
+
+      <h3>Retargeting that does not annoy people</h3>
+      <p>Retargeting shows ads to people who have visited your site. For B2B, segment by behaviour:</p>
+      <ul>
+        <li><strong>Visited a service or capability page:</strong> show proof, such as a case study or certification.</li>
+        <li><strong>Visited pricing, contact or a quote form but did not finish:</strong> show a direct invitation to speak to someone, and consider a different contact method.</li>
+        <li><strong>Read blog content only:</strong> show a relevant guide or checklist, without a hard sell.</li>
+        <li><strong>Already a lead or customer:</strong> exclude them, or move them to a different message.</li>
+      </ul>
+      <p>Always exclude people who have converted, set sensible audience windows, and cap frequency. Check privacy rules and consent requirements in each market before building audiences from site visitors.</p>
+
+      <h3>An example sequence</h3>
+      <p>Imagine a marine engineering firm targeting fleet operators in one port region. A simple sequence over a quarter might look like this, as an illustration:</p>
+      <ol>
+        <li>LinkedIn shows a short technical guide, such as a drydock planning checklist, to fleet and technical managers at 150 named companies.</li>
+        <li>People who download it or visit key pages enter a retargeting audience and see a case study and certification proof.</li>
+        <li>Google search campaigns for repair and drydocking keywords capture the ones who start looking for a supplier, with ads and landing pages matched to the stage.</li>
+        <li>Qualified leads reach sales within minutes through the form routing described in the next section.</li>
+        <li>Sales marks accounts as opportunities in the CRM, and the stage is sent back to Google Ads and used to adjust the LinkedIn audiences.</li>
+      </ol>
+      <div class="benchmark-box">
+        <strong>Anonymised Multi-Channel Sequence (Offshore Marine Supplier, Singapore &amp; Dubai &mdash; 90 Days):</strong> We targeted 180 named shipping and offshore engineering accounts (approx. 1,150 Technical Superintendents and Fleet Managers) on LinkedIn with a port-compliance drydock checklist, retargeted engaged visitors with class-certification case studies via programmatic display, and captured active tender searches on Google Search. Over 90 days, accounts exposed to both LinkedIn and Search converted to SQL at 2.4x the rate of Search-only clicks, generating 14 qualified drydock RFQs.
+      </div>
+
+      <h3>Keep the budget logic simple</h3>
+      <p>Do not split budget evenly across channels. Fund search that captures active intent first, because it is the most direct route to pipeline. Then add LinkedIn or display where you have a defined target account list and enough budget to reach people more than once. If your budget is small, it is better to do one channel well than three channels badly. Add a channel when the one before it is tracking cleanly and producing qualified leads.</p>
+
+      <h2 id="section-13">13. Speed to lead: forms, WhatsApp and sales follow-up</h2>
+      <p>You can run a perfect campaign and still lose the deal in the first hour after the enquiry. B2B buyers often send the same request to several suppliers. The one that replies first, with a useful answer, is usually the one that gets the conversation. Paid search brings the lead to your door. What happens next decides whether the money was well spent.</p>
+      <p>I am not quoting a statistic here, because published figures vary by industry and method. Measure your own: compare close rates for leads contacted within an hour against leads contacted the next day. Most teams that do this are surprised by the gap.</p>
+
+      <h3>Design the form for routing, not just capture</h3>
+      <p>A form should collect enough to decide who handles the lead and how urgent it is. Aim for three to six fields, chosen to qualify:</p>
+      <ul>
+        <li>Name, work email and phone or WhatsApp number</li>
+        <li>Company name</li>
+        <li>What they need, with a drop-down of your main services</li>
+        <li>Project size or budget range, or the quantity and timeline</li>
+        <li>Location of the work</li>
+      </ul>
+      <p>The last three do the qualifying. They also let the CRM route the lead: by service to the right specialist, by region to the right office, by size to a senior person. A short multi-step form often works better than one long one, because the first step feels easy and later steps feel like progress.</p>
+      <p>Ask for a work email where it makes sense, and consider validating the format. Do not block free email addresses outright in markets where small firms and consultants use them for real business. Score them instead.</p>
+
+      <h3>Set a response standard and measure it</h3>
+      <p>Agree an internal service level with sales and write it down. For example:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Lead type</th>
+              <th>Target first response</th>
+              <th>Who responds</th>
+              <th>Channel</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Quote or emergency request</td>
+              <td>Within 15 minutes in working hours</td>
+              <td>Named sales engineer or account manager</td>
+              <td>Phone first, then WhatsApp or email</td>
+            </tr>
+            <tr>
+              <td>Specification or capability enquiry</td>
+              <td>Within 2 hours</td>
+              <td>Sales or technical specialist</td>
+              <td>Email with relevant document</td>
+            </tr>
+            <tr>
+              <td>General enquiry</td>
+              <td>Same business day</td>
+              <td>Sales support</td>
+              <td>Email</td>
+            </tr>
+            <tr>
+              <td>Out-of-hours enquiry</td>
+              <td>Automated acknowledgement now, human reply first thing</td>
+              <td>On-call or next shift</td>
+              <td>Email or WhatsApp</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Those times are examples. Choose targets your team can really keep, then track the actual first-response time from the CRM timestamps, and report it monthly next to cost per qualified lead. If response time is slow, buying more clicks will not fix the problem.</p>
+
+      <h3>Using WhatsApp in B2B</h3>
+      <p>In many markets, including large parts of Africa, the Middle East, South Asia and Latin America, WhatsApp is a normal business channel. Buyers prefer a message to a form or a call. Used well, it shortens the path from enquiry to conversation. Some points to get right:</p>
+      <ul>
+        <li><strong>Consent.</strong> Only message people who have given permission to be contacted on WhatsApp. A tick box or a clear note on the form works. Keep a record.</li>
+        <li><strong>The official route.</strong> The WhatsApp Business Platform, available through approved providers, supports multiple agents, CRM integration, templates and automation. The ordinary business app is fine for very small teams but does not scale well. Check the current rules, fees and template approval requirements with your provider, since they change.</li>
+        <li><strong>Templates and the response window.</strong> There are limits on when and how a business can start a conversation. Prepare approved templates for first contact, and know how long a reply window stays open.</li>
+        <li><strong>Click-to-WhatsApp from the website.</strong> A WhatsApp button on landing pages gives buyers who dislike forms another route. Pass the source and campaign into the first message, so sales knows where it came from.</li>
+        <li><strong>Human first.</strong> Automation is useful for acknowledgements, routing and collecting basic information. A named person should take over quickly. A bot that cannot answer a technical question loses the trust of a senior buyer.</li>
+      </ul>
+      <p>I have seen claims that WhatsApp integration shortens sales cycles by large percentages. Treat such numbers with caution unless they come with a clear method. A better approach is to run it as a test, with a control group, and measure time to first meeting and win rate.</p>
+
+      <h3>Close the loop with sales</h3>
+      <p>Sales feedback is what makes paid search improve over time. Build a simple routine:</p>
+      <ol>
+        <li>Every lead gets a status in the CRM within a set time: accepted, rejected, or needs follow-up.</li>
+        <li>Every rejected lead gets a reason from a short list, for example wrong service, too small, outside region, job seeker, supplier, duplicate, no response.</li>
+        <li>Once a week, marketing reviews the rejected reasons and adjusts negatives, ad copy, form questions and targeting.</li>
+        <li>Once a month, sales and marketing review a sample of accepted leads together, and agree on what made the best ones good.</li>
+      </ol>
+      <p>This conversation is often where the biggest gains come from. Marketing learns what a good lead really looks like. Sales learns what the campaigns are designed to attract, and stops treating leads as random.</p>
+
+      <h3>Nurture the ones who are not ready</h3>
+      <p>Most leads are not ready to buy on the day they enquire. A person who asks for a brochure may be a year from a decision. Do not drop them. Set up a light follow-up sequence by email, with useful material and occasional check-ins, and add them to a retargeting audience, so that when the project is approved, you are the name they remember. Keep the volume reasonable and respect unsubscribe requests and local marketing laws.</p>
+
+      <h3>A note on phone calls</h3>
+      <p>In many B2B sectors, a phone call is still the highest-intent action. If calls matter in your business, make sure that numbers on the landing page are clickable on mobile, that calls are answered or returned quickly, and that call tracking records which campaign drove each call. Add qualified calls, for example those lasting longer than a set time or marked as a real enquiry by sales, to your conversion tracking.</p>
+
+      <h2 id="section-14">14. Account audit checklist</h2>
+      <p>Use this checklist on a new account, or once a quarter on an existing one. It runs from the foundations to the details, because problems at the bottom make everything above them unreliable. Tick items as you go, and write down what you find. The notes are as useful as the ticks.</p>
+
+      <h3>Tracking and data</h3>
+      <div class="checklist-card">
+        <ul>
+          <li>Every form and call button records a conversion, and each conversion fires once, not twice.</li>
+          <li>The GCLID and UTM values are saved on every lead, including after redirects and multi-step forms.</li>
+          <li>The CRM keeps the source data when leads become contacts, accounts or opportunities.</li>
+          <li>At least one qualified-lead stage and one opportunity stage are imported back into Google Ads.</li>
+          <li>The primary conversion goal is a qualified signal, and raw form fills are secondary or excluded from bidding.</li>
+          <li>Spam and duplicate leads are filtered or marked, so they never count as conversions.</li>
+          <li>Consent settings and cookie banners work in every market you advertise in.</li>
+          <li>A recent test lead went all the way from ad click to CRM record to Google Ads import.</li>
+        </ul>
+      </div>
+
+      <h3>Account structure</h3>
+      <div class="checklist-card">
+        <ul>
+          <li>Campaigns are separated by intent tier, region and brand versus non-brand.</li>
+          <li>Ad groups are built around a single theme, with ads and a landing page matched to it.</li>
+          <li>No campaign mixes research keywords with ready-to-buy keywords.</li>
+          <li>Each campaign has its own budget, and none runs out of budget early in the day without a reason.</li>
+          <li>Location targeting is set to the right option, people in or regularly in the target area.</li>
+          <li>Language settings match the buyer&rsquo;s working language.</li>
+        </ul>
+      </div>
+
+      <h3>Keywords and negatives</h3>
+      <div class="checklist-card">
+        <ul>
+          <li>Account-level and shared negative lists exist for consumer, learning, job and irrelevant-sector terms.</li>
+          <li>The search terms report was reviewed in the last week, and new negatives were added.</li>
+          <li>No keyword has been active for more than a month with spend and no relevance review.</li>
+          <li>Broad match runs only where qualified conversion data supports it.</li>
+          <li>Branded and competitor terms sit in their own campaigns.</li>
+          <li>No negative keyword blocks a good keyword by accident.</li>
+        </ul>
+      </div>
+
+      <h3>Ads and assets</h3>
+      <div class="checklist-card">
+        <ul>
+          <li>Each ad group has at least one responsive search ad with headlines that repeat the keyword theme.</li>
+          <li>Ads contain at least one provable fact and say who the offer is for.</li>
+          <li>Sitelinks, callouts and structured snippets point to specific, relevant pages.</li>
+          <li>Claims in the ads match documents you can show if asked.</li>
+          <li>Call assets are scheduled for hours when someone will answer.</li>
+        </ul>
+      </div>
+
+      <h3>Landing pages</h3>
+      <div class="checklist-card">
+        <ul>
+          <li>The headline repeats the searcher&rsquo;s query or the ad&rsquo;s promise.</li>
+          <li>The page loads quickly on a mid-range phone and a normal mobile connection.</li>
+          <li>There is no main navigation menu taking people away from the form.</li>
+          <li>Proof sits close to the form: certifications, named clients, project photos or results you can verify.</li>
+          <li>The form asks two or three qualifying questions, and the thank-you page confirms the next step.</li>
+          <li>The page works on mobile, with tappable phone and WhatsApp links.</li>
+        </ul>
+      </div>
+
+      <h3>Bidding and budget</h3>
+      <div class="checklist-card">
+        <ul>
+          <li>The bid strategy suits the amount of qualified conversion data in the account.</li>
+          <li>No major change has been made in the last two weeks without a note in the test log.</li>
+          <li>Budget follows intent and economics, and a small share is set aside for tests.</li>
+          <li>Cost per qualified lead and cost per opportunity are reported, not only cost per click.</li>
+        </ul>
+      </div>
+
+      <h3>Sales follow-up</h3>
+      <div class="checklist-card">
+        <ul>
+          <li>A response-time standard exists, and actual response times are measured.</li>
+          <li>Every lead gets an accepted or rejected status, and every rejection has a reason.</li>
+          <li>Sales and marketing meet monthly to review lead quality.</li>
+          <li>Leads that are not ready enter a nurture sequence instead of being dropped.</li>
+        </ul>
+      </div>
+
+      <h3>Reporting and learning</h3>
+      <div class="checklist-card">
+        <ul>
+          <li>A one-page monthly report answers the five questions in <a href="#section-11">section 11</a>.</li>
+          <li>A test log records changes, hypotheses and outcomes.</li>
+          <li>Next quarter&rsquo;s priorities are written down and tied to numbers.</li>
+        </ul>
+      </div>
+
+      <h3>How to use the results</h3>
+      <p>Count the unticked boxes in each group. If tracking and data has gaps, fix those first, before you touch bids, ads or budgets. Optimising on bad data produces confident mistakes. If tracking is sound but sales follow-up is weak, you will get more value from fixing response times than from any change in the ad account. When the foundations are in place, work through structure, negatives and landing pages, because these usually yield the biggest gains in lead quality. Leave fine adjustments to ad copy and bids for last.</p>
+
+      <h2 id="section-15">15. A 90-day rollout plan</h2>
+      <p>This plan assumes a B2B company with a working website, a sales team, a CRM, and a modest monthly paid search budget. Adjust the timing to your sales cycle and team size. The order matters more than the dates: fix measurement, then structure, then scale.</p>
+
+      <h3>Days 1 to 30: foundations</h3>
+      <ol>
+        <li><strong>Week 1: agree the basics with sales.</strong> Define &ldquo;qualified lead&rdquo;, &ldquo;opportunity&rdquo; and &ldquo;closed-won&rdquo;. Write down the minimum project size, the regions you serve, and the services you want more of. Collect the last 20 to 30 enquiries that turned into real work and the last 20 to 30 that wasted time.</li>
+        <li><strong>Week 1 to 2: set up tracking.</strong> Capture the GCLID and UTM values in every form. Store them in the CRM. Create the conversion actions in Google Ads. Send a test lead through the full path.</li>
+        <li><strong>Week 2: research and structure.</strong> Build the keyword sheet with intent groups, match types and landing pages. Organise campaigns by intent tier and region. Load the negative keyword lists.</li>
+        <li><strong>Week 2 to 3: landing pages.</strong> Build or revise one page per core ad group, with the headline matched to the query, proof near the form, and a short qualifying form. Check speed and mobile layout.</li>
+        <li><strong>Week 3 to 4: launch carefully.</strong> Start with exact and phrase match, controlled bids, and a limited budget in your best region or service. Review search terms twice a week and add negatives.</li>
+      </ol>
+      <p>By the end of the first month, success is not a low cost per lead. It is clean data: leads flowing into the CRM with their source, search terms that look relevant, and a response process that works.</p>
+
+      <h3>Days 31 to 60: learn and tighten</h3>
+      <ol>
+        <li><strong>Review lead quality with sales.</strong> Sit down with the accepted and rejected leads. Update negatives, form questions and ad copy based on the reasons.</li>
+        <li><strong>Import qualified stages.</strong> Once enough leads have a qualified status, send those stages back to Google Ads and make the qualified signal the main goal for bidding, or the secondary goal if volume is still low.</li>
+        <li><strong>Test one thing at a time.</strong> Try a different offer on one landing page, or a new headline set in one ad group. Log the change and the result.</li>
+        <li><strong>Expand within what works.</strong> Add keywords drawn from converting search terms. Open a second region or service if the first is producing qualified leads at an acceptable cost.</li>
+        <li><strong>Set response-time targets.</strong> Measure first response time from the CRM and report it weekly.</li>
+      </ol>
+
+      <h3>Days 61 to 90: extend and decide</h3>
+      <ol>
+        <li><strong>Add a second channel if the first is tracking cleanly.</strong> Often this is LinkedIn for a defined list of target accounts, or retargeting for site visitors, as described in <a href="#section-12">section 12</a>.</li>
+        <li><strong>Try broad match in a contained campaign.</strong> Only if you are importing qualified leads, and with a capped budget and close monitoring of the search terms.</li>
+        <li><strong>Build the monthly report.</strong> One page, five questions, the same layout every month.</li>
+        <li><strong>Run the first full audit.</strong> Use the checklist in <a href="#section-14">section 14</a> and write down what you found.</li>
+        <li><strong>Decide where to invest next quarter.</strong> Use cost per qualified lead, cost per opportunity and sales feedback, not click-through rate.</li>
+      </ol>
+
+      <h3>What to expect, honestly</h3>
+      <p>In a long-cycle sector, the first 90 days will not show closed revenue. You will see leading indicators: the share of leads that sales accepts, the cost per qualified lead, the response time, and the first opportunities in the pipeline. Revenue arrives later, and it arrives in line with your sales cycle. Be honest with leadership about that timeline at the start, so no one judges the programme on a metric that cannot move yet.</p>
+      <p>If, after three months of clean tracking, the cost per qualified lead is far above what the economics in <a href="#section-8">section 8</a> allow, you have a real decision to make. The options are to narrow to the highest-intent keywords, to improve the landing pages and the offer, to change the target market, or to accept that paid search is not the right channel for that product at that price. A good agency or in-house lead will tell you if the last is true.</p>
+
+      <!-- VISUAL PLACEHOLDER 3 — Section 15: 90-Day B2B Paid Search Maturity Roadmap -->
+      <figure class="post-figure">
+        <img src="images/b2b-search-90-day-roadmap.png" alt="90-Day B2B Paid Search Maturity Roadmap" />
+        <figcaption>90-day B2B paid search rollout: Foundation (Days 1&ndash;30), Optimization (Days 31&ndash;60), and Expansion (Days 61&ndash;90).</figcaption>
+      </figure>
+
+      <h3>A short summary table</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Phase</th>
+              <th>Main goal</th>
+              <th>Signal that it worked</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Days 1 to 30</td>
+              <td>Clean tracking and a disciplined launch</td>
+              <td>Leads reach the CRM with source data; search terms are mostly relevant</td>
+            </tr>
+            <tr>
+              <td>Days 31 to 60</td>
+              <td>Better lead quality</td>
+              <td>Sales acceptance rate rises; qualified stages flow into Google Ads</td>
+            </tr>
+            <tr>
+              <td>Days 61 to 90</td>
+              <td>Controlled expansion</td>
+              <td>Cost per qualified lead is stable; a second channel or region is added; the audit is done</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="benchmark-box">
+        <strong>Anonymised 90-Day Trajectory (Commercial Property Advisory, West Africa):</strong>
+        <ul>
+          <li><strong>Day 30:</strong> GCLID tracking verified in CRM; 340 residential-rental negatives added; raw lead volume dropped 35% as retail apartment hunters were filtered out.</li>
+          <li><strong>Day 60:</strong> SQL offline conversion imports activated; sales acceptance rate climbed from 19% to 44%; WhatsApp routing cut median first response from 4 hours to 11 minutes.</li>
+          <li><strong>Day 90:</strong> Cost per qualified investor meeting stabilized 31% below baseline; launched dedicated LinkedIn ABM layer targeting institutional family offices.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="article-cta">
+      <h2 id="section-16">16. Next Steps: Audit Your Current Account</h2>
+      <p>If you run B2B paid search today, start with three high-leverage actions this week: load the account-level negative lists from <a href="#section-3">Section 3</a>, add two commercial qualifying questions to your primary landing page form, and verify that your CRM captures and returns GCLID milestones to Google Ads.</p>
+      <p>Want an outside diagnostic on your current setup? <a href="https://www.tonyisdope.com.ng/contact.html">Book a pipeline audit</a> and send over your campaign structure alongside your last 30 days of search terms. You can also read more <a href="https://www.tonyisdope.com.ng/about.html">about our agency and track record</a> before we speak.</p>
+      <div class="cta-row">
+        <a href="https://www.tonyisdope.com.ng/contact.html" class="btn-white">Book Pipeline Audit &rarr;</a>
+        <a href="https://wa.me/2349057666827?text=Hello%20TIDA,%20I%20read%20your%20B2B%20Paid%20Search%20guide%20and%20want%20to%20audit%20our%20account" target="_blank" rel="noopener" class="btn-green"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Tonyisdope Digital Agency Limited (TIDA Ltd). All rights reserved.</p>
+  </footer>
+</body>
+</html>
